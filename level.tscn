@@ -279,7 +279,7 @@ region_rect = Rect2(0, 0, 320, 48)
 
 [node name="Player" parent="Player" unique_id=2052537644 instance=ExtResource("1_u52ul")]
 position = Vector2(194, 542)
-test_immortality = true
+test_immortality = false
 
 [node name="Camera2D" parent="Player/Player" index="2"]
 limit_right = 10096

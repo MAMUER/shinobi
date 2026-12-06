@@ -40,6 +40,15 @@ stream = ExtResource("5_music")
 volume_db = -12.0
 script = ExtResource("6_music")
 
+[node name="ControlsHint" type="Label" parent="."]
+offset_left = 150.0
+offset_top = 600.0
+offset_right = 1002.0
+offset_bottom = 640.0
+theme_override_font_sizes/font_size = 16
+text = "A/D — бег, пробел — прыжок, ЛКМ — атака, E — кунай, Esc — пауза"
+horizontal_alignment = 1
+
 [node name="SettingsMenu" type="CanvasLayer" parent="."]
 layer = 10
 script = ExtResource("4_settings")
