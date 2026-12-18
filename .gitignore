@@ -5,6 +5,7 @@
 .kilo
 /build/
 /shinobi.exe
+pdf/
 .DS_Store
 
 # Normalize EOL for all files that Git considers text files.
